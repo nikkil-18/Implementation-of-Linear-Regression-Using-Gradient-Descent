@@ -21,8 +21,8 @@ To write a program to predict the profit of a city using the linear regression m
 ```
 /*
 Program to implement the linear regression using gradient descent.
-Developed by: Nevathitha N
-RegisterNumber: 212224230185
+Developed by: Nikkil varshan
+RegisterNumber: 212225040280
 */
 ```
 
